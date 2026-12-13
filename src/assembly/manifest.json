@@ -1,0 +1,36 @@
+{
+  "name": "${project.artifactId}",
+  "version": "${project.version}",
+  "title": "${connector.title}",
+  "description": "${connector.description}",
+  "documentation_url": "${connector.docsUrl}",
+  "logo": "assets/logo.png",
+  "owner": {
+    "username": "${connector.owner}",
+    "type": "user",
+    "name": "My Name",
+    "url": "https://example.com"
+  },
+  "support": {
+    "provider_name": "My Company",
+    "summary": "Community supported",
+    "url": "https://example.com/support",
+    "logo": "assets/logo.png"
+  },
+  "tags": ["kafka", "my-system"],
+  "component_types": ["sink"],
+  "features": {
+    "supported_encodings": ["any"],
+    "single_message_transforms": true,
+    "confluent_control_center_integration": true,
+    "kafka_connect_api": true
+  },
+  "license": [
+    {
+      "name": "Apache License 2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+  ],
+  "requirements": ["Kafka 3.x"],
+  "release_date": "${maven.build.timestamp}"
+}
